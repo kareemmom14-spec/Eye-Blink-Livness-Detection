@@ -1,0 +1,5 @@
+trainer.yml
+__pycache__/
+*.pyc
+venv/
+.venv/
